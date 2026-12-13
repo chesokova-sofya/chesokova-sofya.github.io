@@ -1,6 +1,6 @@
 # Chesnokova Sofya Mikhailovna — IDE для веб-разработки
 
-**Live-сайт:** https://chesokova-sofya.github.io/webide-site/
+**Live-сайт:** https://chesokova-sofya.github.io/
 
 Учебный тематический сайт о средах разработки для веба: **Visual Studio Code**, **PhpStorm** и **WebStorm**. Сверстан на CSS-фреймворке **[Basscss](https://basscss.com/)** с собственными стилями по методологии БЭМ.
 
