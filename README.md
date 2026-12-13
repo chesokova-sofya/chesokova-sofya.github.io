@@ -59,4 +59,4 @@ GitHub → **Settings → Pages → Deploy from a branch** → ветка `main`
 
 ## Автор
 
-Чеснокова Софья Михайловна (Chesnokova Sofya Mikhailovna), группа _указать_.
+Чеснокова Софья Михайловна (Chesnokova Sofya Mikhailovna), группа 835.
